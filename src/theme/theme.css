@@ -102,10 +102,10 @@
   --theme-header-glass: rgba(255, 255, 255, 0.92);
   --theme-login-hero-bg: #090b18;
 
-  /* 4. Typography & Ink */
-  --theme-font-sans: 'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --theme-font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --theme-font-mono: 'JetBrains Mono', monospace;
+  /* 4. Typography & Ink (Bound to centralized typography.css tokens) */
+  --theme-font-sans: var(--font-family-base);
+  --theme-font-display: var(--font-family-heading);
+  --theme-font-mono: var(--font-family-mono);
 
   --theme-text-primary: #0f172a;
   --theme-text-secondary: #475569;
@@ -1538,10 +1538,23 @@
   --color-theme-border: var(--theme-border);
   --color-theme-border-strong: var(--theme-border-strong);
 
-  /* Font families */
-  --font-sans: var(--theme-font-sans);
-  --font-display: var(--theme-font-display);
-  --font-mono: var(--theme-font-mono);
+  /* Font families & centralized modular type scale */
+  --font-sans: var(--font-family-base);
+  --font-display: var(--font-family-heading);
+  --font-mono: var(--font-family-mono);
+
+  --text-xs: var(--type-size-label);
+  --text-xs--line-height: var(--type-leading-label);
+  --text-sm: var(--type-size-body);
+  --text-sm--line-height: var(--type-leading-body);
+  --text-base: var(--type-size-h3);
+  --text-base--line-height: var(--type-leading-h3);
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.35;
+  --text-xl: var(--type-size-h2);
+  --text-xl--line-height: var(--type-leading-h2);
+  --text-2xl: var(--type-size-h1);
+  --text-2xl--line-height: var(--type-leading-h1);
 
   /* Neutral scale (dark elevation steps dynamically track active theme) */
   --color-white: #ffffff;

@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./theme/typography.css";
 @import "./theme/theme.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -131,12 +132,16 @@ html.theme-transitioning *::after {
  * ============================================================================ */
 
 h1, h2, h3, h4, h5, h6, .font-display {
-  font-family: var(--theme-font-display);
-  letter-spacing: -0.015em;
+  font-family: var(--font-family-heading);
+  letter-spacing: var(--type-tracking-heading);
 }
 
-.font-mono, .tabular-nums {
-  font-family: var(--theme-font-mono);
+.font-mono {
+  font-family: var(--font-family-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
@@ -281,26 +286,6 @@ h1, h2, h3, h4, h5, h6, .font-display {
 
 #root > .blue-clay-theme aside.applicant-details-sidebar [class~="text-[#444]"] {
   color: var(--theme-text-secondary);
-}
-
-#root > .blue-clay-theme aside.applicant-details-sidebar h2 {
-  font-size: 17px;
-  line-height: 1.35;
-}
-
-#root > .blue-clay-theme aside.applicant-details-sidebar .text-\[10px\] {
-  font-size: 12px;
-  line-height: 1.4;
-}
-
-#root > .blue-clay-theme aside.applicant-details-sidebar .font-medium,
-#root > .blue-clay-theme aside.applicant-details-sidebar .font-semibold {
-  font-size: 14px;
-  line-height: 1.45;
-}
-
-#root > .blue-clay-theme aside.applicant-details-sidebar .text-\[11px\] {
-  font-size: 13px;
 }
 
 #root > .blue-clay-theme aside [class~="text-[#FFFFFF]"] {
